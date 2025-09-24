@@ -1,0 +1,9 @@
+Voici la structure actuelle proposée par l'instructeur. a partir de la, on peut commencer le 'FromServlet' et 'web.xml'. Après creation du code, je souhaite recevoir un fichier 'deploy.bat' dans la racine et qui va:
+-compiler les servlet et toute autre fichier java dans main
+-packer/copier le tout dans un dossier /build
+-creer une archive 'Framework.war'
+-copier celui ci dans 'C:/Apache/Tomcat-10/webapps'
+
+
+
+promt 2: petite imprecision de ma part ici,je m'en excuse. Le framework est un mini framework que l'on va creer "from scratch". Pour ce premier sprint (sprint 01 dans Git). la fonctionnalité demandée est la redirection de l'url, ce qu'on vient de faire. ainsi ce projet ne devrait contenir aucune page jsp(pour le moment). C'est dans un autre projet 'Test', projet simple dans Tomcat toujours, qui va recevoir le framework sous forme de fichier .jar dans son propre lib. la coeur du projet se centre donc dans la creation du framework que l'on apellera 'my-framework-0.0.1.jar' Ainsi il est peut-etre preferable de reprendre projet de zéro
